@@ -1,0 +1,3 @@
+# Task Manager CLI - Requirements
+# Uses only Python standard library - no external packages required
+# Python 3.6+ recommended
